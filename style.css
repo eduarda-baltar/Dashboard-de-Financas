@@ -1,4 +1,3 @@
-/* --- Variáveis de Cores e Estilos --- */
 :root {
     --bg-color: #f0f2f5;
     --text-color: #363f5f;
@@ -12,7 +11,6 @@
     --primary-hover: #6933ff;
 }
 
-/* --- Resets Básicos --- */
 * {
     margin: 0;
     padding: 0;
@@ -32,7 +30,7 @@ body {
 
 .dashboard-container {
     width: 100%;
-    max-width: 800px; /* Um pouco mais largo que o To-Do para acomodar os cards */
+    max-width: 800px; 
     margin: 0 auto;
 }
 
@@ -48,7 +46,6 @@ h2 {
     font-weight: 500;
 }
 
-/* --- Cards de Resumo (Layout Responsivo) --- */
 .resume-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -81,7 +78,6 @@ h2 {
     white-space: nowrap;
 }
 
-/* Cores específicas de destaque para cada card */
 .card.income p {
     color: var(--green);
 }
@@ -90,7 +86,6 @@ h2 {
     color: var(--red);
 }
 
-/* O card de total ganha um destaque especial roxo */
 .card.total {
     background: var(--primary);
     color: #ffffff;
@@ -104,7 +99,6 @@ h2 {
     color: #ffffff;
 }
 
-/* --- Histórico / Lista de Transações --- */
 .history-container {
     margin-bottom: 40px;
 }
@@ -122,11 +116,10 @@ h2 {
     justify-content: space-between;
     align-items: center;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-    border-left: 5px solid #ccc; /* Borda neutra padrão */
+    border-left: 5px solid #ccc; 
     position: relative;
 }
 
-/* Indicadores visuais na lateral esquerda de cada item da lista */
 .transactions-list li.income-item {
     border-left-color: var(--green);
 }
@@ -147,7 +140,7 @@ h2 {
     color: var(--red);
 }
 
-/* Botão de excluir sutil que aparece no hover do item */
+
 .delete-btn {
     background: none;
     border: none;
@@ -167,7 +160,7 @@ h2 {
     align-items: center;
 }
 
-/* --- Formulário de Cadastro --- */
+
 .form-container {
     background: var(--card-bg);
     padding: 30px;
