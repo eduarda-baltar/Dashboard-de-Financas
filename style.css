@@ -1,0 +1,227 @@
+/* --- Variáveis de Cores e Estilos --- */
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #363f5f;
+    --text-light: #969cb3;
+    --card-bg: #ffffff;
+    
+    --green: #12a454;
+    --red: #e52e4d;
+    --blue: #494d4b;
+    --primary: #5429cc;
+    --primary-hover: #6933ff;
+}
+
+/* --- Resets Básicos --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 800px; /* Um pouco mais largo que o To-Do para acomodar os cards */
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* --- Cards de Resumo (Layout Responsivo) --- */
+.resume-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card h3 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Cores específicas de destaque para cada card */
+.card.income p {
+    color: var(--green);
+}
+
+.card.expense p {
+    color: var(--red);
+}
+
+/* O card de total ganha um destaque especial roxo */
+.card.total {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.card.total h3 {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.card.total p {
+    color: #ffffff;
+}
+
+/* --- Histórico / Lista de Transações --- */
+.history-container {
+    margin-bottom: 40px;
+}
+
+.transactions-list {
+    list-style: none;
+}
+
+.transactions-list li {
+    background: var(--card-bg);
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    border-left: 5px solid #ccc; /* Borda neutra padrão */
+    position: relative;
+}
+
+/* Indicadores visuais na lateral esquerda de cada item da lista */
+.transactions-list li.income-item {
+    border-left-color: var(--green);
+}
+
+.transactions-list li.expense-item {
+    border-left-color: var(--red);
+}
+
+.list-amount {
+    font-weight: 600;
+}
+
+.list-amount.plus {
+    color: var(--green);
+}
+
+.list-amount.minus {
+    color: var(--red);
+}
+
+/* Botão de excluir sutil que aparece no hover do item */
+.delete-btn {
+    background: none;
+    border: none;
+    color: var(--text-light);
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-left: 15px;
+    transition: color 0.2s;
+}
+
+.delete-btn:hover {
+    color: var(--red);
+}
+
+.li-left-content {
+    display: flex;
+    align-items: center;
+}
+
+/* --- Formulário de Cadastro --- */
+.form-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #dcdce6;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #fafafa;
+    color: var(--text-color);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+}
+
+.form-group small {
+    display: block;
+    margin-top: 6px;
+    color: var(--text-light);
+    font-size: 0.8rem;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background: var(--primary-hover);
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças+ | Controle de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard-container">
+        <h1>Controle Financeiro</h1>
+
+        <!-- Cards de Resumo -->
+        <section class="resume-cards">
+            <div class="card income">
+                <h3>Entradas</h3>
+                <p id="money-plus">R$ 0,00</p>
+            </div>
+            <div class="card expense">
+                <h3>Saídas</h3>
+                <p id="money-minus">R$ 0,00</p>
+            </div>
+            <div class="card total">
+                <h3>Saldo Total</h3>
+                <p id="balance">R$ 0,00</p>
+            </div>
+        </section>
+
+        <!-- Histórico / Extrato -->
+        <section class="history-container">
+            <h2>Histórico de Transações</h2>
+            <ul id="transactions-list" class="transactions-list">
+                <!-- Inserido dinamicamente via JS -->
+            </ul>
+        </section>
+
+        <!-- Formulário de Cadastro -->
+        <section class="form-container">
+            <h2>Nova Transação</h2>
+            <form id="form">
+                <div class="form-group">
+                    <label for="text">Descrição</label>
+                    <input type="text" id="text" placeholder="Ex: Salário, Mercado, Pet shop..." required />
+                </div>
+                <div class="form-group">
+                    <label for="amount">Valor (R$)</label>
+                    <input type="number" step="0.01" id="amount" placeholder="Ex: 250.00 ou -50.00" required />
+                    <small>Use o sinal de menos (-) para despesas/saídas.</small>
+                </div>
+                <button class="btn-submit">Adicionar Transação</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
